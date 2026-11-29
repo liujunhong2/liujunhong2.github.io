@@ -2919,6 +2919,7 @@ a.ride-cell:focus-visible {
 <p>2026-08-30 <span class="distance" data-date="2026-08-30" data-distance="29.83">29.83 km</span> (ad300)</p>
 <p>2026-10-01 <span class="distance" data-date="2026-10-01" data-distance="29.43">29.43 km</span> (ad300)</p>
 <p>2026-10-25 <span class="distance" data-date="2026-10-25" data-distance="46.69">46.69 km</span> (ad300)</p>
+<p>2026-11-29 <span class="distance" data-date="2026-11-29" data-distance="45.95">45.95 km</span> (ad300)</p>
 <blockquote>
 <p><strong>总行程</strong>: <span id="total-distance">计算中...</span></p>
 </blockquote>
