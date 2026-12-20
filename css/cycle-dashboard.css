@@ -1,0 +1,525 @@
+#ride-dashboard-root {
+  margin: 1.5rem 0 2rem;
+}
+
+.ride-github-panel {
+  padding: 16px 20px;
+  border: 1px solid #d0d7de;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #24292f;
+}
+
+.ride-github-header {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.ride-stat-card {
+  padding: 12px;
+  border-radius: 6px;
+  background: #f6f8fa;
+  text-align: center;
+}
+
+.ride-stat-card strong {
+  display: block;
+  font-size: 20px;
+  color: #24292f;
+  line-height: 1.4;
+}
+
+.ride-stat-card span {
+  font-size: 13px;
+  color: #57606a;
+}
+
+.ride-year-switcher {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.ride-year-btn {
+  padding: 6px 14px;
+  border: 1px solid #C7E5E2;
+  border-radius: 6px;
+  background: #F5FCFB;
+  color: #6A4936;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.ride-year-btn:hover {
+  background: #FFF7D6;
+}
+
+.ride-year-btn.active {
+  background: #9E6B4A;
+  border-color: #9E6B4A;
+  color: #FFFDF7;
+}
+
+.ride-year-section {
+  margin-top: 24px;
+}
+
+.ride-year-title {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 600;
+  color: #9E6B4A;
+}
+
+.ride-year-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.ride-report-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex: 0 0 auto;
+  padding: 6px 12px;
+  border: 1px solid #9E6B4A;
+  border-radius: 999px;
+  background: #FFFDF7;
+  color: #9E6B4A;
+  font-size: 13px;
+  line-height: 1.4;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.ride-report-trigger::before {
+  content: "▸";
+  font-size: 11px;
+  transition: transform 0.2s ease;
+}
+
+.ride-report-trigger:hover,
+.ride-report-trigger[aria-expanded="true"] {
+  background: #9E6B4A;
+  color: #FFFDF7;
+}
+
+.ride-report-trigger[aria-expanded="true"]::before {
+  transform: rotate(90deg);
+}
+
+.ride-report-trigger:focus-visible {
+  outline: 2px solid #82C9C5;
+  outline-offset: 2px;
+}
+
+.ride-year-report {
+  overflow: hidden;
+  margin: 0 0 16px;
+  border: 1px solid #D9A86C;
+  border-radius: 14px;
+  background: #FFFDF7;
+  color: #6A4936;
+  box-shadow: 0 12px 32px rgba(158, 107, 74, 0.14);
+}
+
+.ride-year-report[hidden] {
+  display: none;
+}
+
+.ride-report-hero {
+  display: grid;
+  grid-template-columns: 1.08fr 0.92fr;
+  gap: 0;
+  background: #FCD857;
+  color: #6A4936;
+}
+
+.ride-report-hero > div:first-child {
+  padding: 24px;
+  background: #FCD857;
+}
+
+.ride-report-eyebrow {
+  margin: 0 0 8px;
+  color: rgba(106, 73, 54, 0.72);
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.ride-report-title {
+  margin: 0 0 8px;
+  font-size: 24px;
+  line-height: 1.3;
+}
+
+.ride-report-subtitle {
+  max-width: 520px;
+  margin: 0;
+  color: rgba(106, 73, 54, 0.86);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.ride-report-hero-distance {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 24px;
+  background: #82C9C5;
+  text-align: left;
+}
+
+.ride-report-hero-distance strong {
+  display: block;
+  font-size: 42px;
+  line-height: 1;
+  letter-spacing: -0.04em;
+}
+
+.ride-report-hero-distance span {
+  display: block;
+  margin-top: 8px;
+  color: rgba(106, 73, 54, 0.72);
+  font-size: 12px;
+}
+
+.ride-report-content {
+  display: grid;
+  gap: 18px;
+  padding: 18px;
+}
+
+.ride-report-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.ride-report-metric {
+  padding: 13px 14px;
+  border: 1px solid #C7E5E2;
+  border-radius: 9px;
+  background: #FFFDF7;
+}
+
+.ride-report-metric strong {
+  display: block;
+  color: #9E6B4A;
+  font-size: 19px;
+  line-height: 1.4;
+}
+
+.ride-report-metric span {
+  color: #806B58;
+  font-size: 12px;
+}
+
+.ride-report-section-label {
+  margin: 0 0 10px;
+  color: #806B58;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.ride-report-months-list,
+.ride-report-highlights {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ride-report-months-list {
+  display: grid;
+  gap: 9px;
+}
+
+.ride-report-months-list li {
+  display: grid;
+  grid-template-columns: 74px minmax(0, 1fr) 76px;
+  align-items: center;
+  gap: 10px;
+  color: #6A4936;
+  font-size: 13px;
+}
+
+.ride-report-month-bar {
+  height: 7px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: #DDF0EE;
+}
+
+.ride-report-month-bar span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #82C9C5, #9E6B4A);
+}
+
+.ride-report-months-list li.is-empty {
+  color: #A28A72;
+}
+
+.ride-report-months-list li.is-empty .ride-report-month-bar {
+  background: repeating-linear-gradient(135deg, #F2EEDB 0, #F2EEDB 4px, #E9E0C1 4px, #E9E0C1 8px);
+}
+
+.ride-report-months-list li.is-empty span:last-child {
+  color: #A28A72;
+}
+
+.ride-report-months-list li span:last-child,
+.ride-report-highlights li span:last-child {
+  color: #806B58;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.ride-report-lower {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.82fr);
+  gap: 18px;
+}
+
+.ride-report-highlights {
+  display: grid;
+  gap: 8px;
+}
+
+.ride-report-highlights li {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #D9ECEA;
+  color: #6A4936;
+  font-size: 13px;
+}
+
+.ride-report-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.ride-report-tag {
+  padding: 5px 9px;
+  border: 1px solid #9E6B4A;
+  border-radius: 999px;
+  background: #9E6B4A;
+  color: #FFFDF7;
+  font-size: 12px;
+}
+
+.ride-report-note {
+  margin: 0;
+  padding: 12px 14px;
+  border-left: 3px solid #82C9C5;
+  background: #FFF7D6;
+  color: #806B58;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.ride-report-personal-summary {
+  margin: 0;
+  padding: 16px 18px;
+  border: 1px solid #D9A86C;
+  border-radius: 10px;
+  background: #FFFDF7;
+  color: #6A4936;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.ride-report-personal-summary::before {
+  content: "写给这一年的话";
+  display: block;
+  margin-bottom: 6px;
+  color: #9E6B4A;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.ride-year-summary {
+  margin-bottom: 10px;
+  font-size: 14px;
+  color: #57606a;
+}
+
+.ride-github-body {
+  overflow-x: auto;
+  padding: 12px;
+  border: 1px solid #d8dee4;
+  border-radius: 6px;
+}
+
+.ride-months {
+  display: grid;
+  grid-template-columns: repeat(54, 13px);
+  gap: 3px;
+  margin-left: 36px;
+  margin-bottom: 4px;
+  font-size: 12px;
+  color: #57606a;
+  min-width: max-content;
+}
+
+.ride-month {
+  white-space: nowrap;
+}
+
+.ride-grid-area {
+  display: flex;
+  min-width: max-content;
+}
+
+.ride-weekdays {
+  display: grid;
+  grid-template-rows: repeat(7, 13px);
+  gap: 3px;
+  width: 30px;
+  margin-right: 6px;
+  font-size: 12px;
+  color: #57606a;
+}
+
+.ride-weekdays span {
+  height: 13px;
+  line-height: 13px;
+}
+
+.ride-heatmap {
+  display: grid;
+  grid-auto-flow: column;
+  grid-template-rows: repeat(7, 13px);
+  gap: 3px;
+  min-width: max-content;
+}
+
+.ride-cell {
+  width: 13px;
+  height: 13px;
+  border-radius: 2px;
+  background: #ebedf0;
+  box-shadow: inset 0 0 0 1px rgba(27, 31, 35, 0.06);
+}
+
+.ride-cell:hover {
+  outline: 1px solid rgba(27, 31, 35, 0.6);
+  outline-offset: 1px;
+}
+
+a.ride-cell {
+  display: block;
+  border-bottom: 0;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+a.ride-cell:focus-visible {
+  outline: 2px solid #82C9C5;
+  outline-offset: 2px;
+}
+
+.distance[data-date] {
+  scroll-margin-top: 80px;
+}
+
+.distance[data-date]:target {
+  padding: 2px 4px;
+  border-radius: 4px;
+  background: #fff3b0;
+}
+
+.ride-cell.level-0,
+.ride-legend-box.level-0 {
+  background: #ebedf0;
+}
+
+.ride-cell.level-1,
+.ride-legend-box.level-1 {
+  background: #9be9a8;
+}
+
+.ride-cell.level-2,
+.ride-legend-box.level-2 {
+  background: #40c463;
+}
+
+.ride-cell.level-3,
+.ride-legend-box.level-3 {
+  background: #30a14e;
+}
+
+.ride-cell.level-4,
+.ride-legend-box.level-4 {
+  background: #216e39;
+}
+
+.ride-github-footer {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 4px;
+  margin-top: 12px;
+  font-size: 12px;
+  color: #57606a;
+}
+
+.ride-legend-box {
+  width: 13px;
+  height: 13px;
+  border-radius: 2px;
+  box-shadow: inset 0 0 0 1px rgba(27, 31, 35, 0.06);
+}
+
+@media (max-width: 700px) {
+  .ride-github-header {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .ride-report-hero {
+    display: block;
+  }
+
+  .ride-report-hero-distance {
+    min-height: 132px;
+  }
+
+  .ride-report-lower {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 500px) {
+  .ride-github-header {
+    grid-template-columns: 1fr;
+  }
+
+  .ride-year-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .ride-report-metrics {
+    grid-template-columns: 1fr;
+  }
+
+  .ride-report-months-list li {
+    grid-template-columns: 62px minmax(0, 1fr) 68px;
+    gap: 7px;
+  }
+}
